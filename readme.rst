@@ -1,4 +1,4 @@
-** DEPRECATED **
+**DEPRECATED**
 ==========================
 
 SACD Ripper is no longer maintained. Its successor for working with SACD images
