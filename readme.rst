@@ -1,7 +1,7 @@
-## DEPRECATED
+** DEPRECATED **
 ==========================
 
-### SACD Ripper is no longer maintained. Its successor for working with SACD images
+SACD Ripper is no longer maintained. Its successor for working with SACD images
 on a computer is **DSD Nexus**: https://github.com/wichers/dsd-nexus
 
 DSD Nexus runs on Windows, Linux and macOS and can:
