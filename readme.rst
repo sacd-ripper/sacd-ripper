@@ -1,3 +1,22 @@
+This project is deprecated
+==========================
+
+SACD Ripper is no longer maintained. Its successor for working with SACD images
+on a computer is **DSD Nexus**: https://github.com/wichers/dsd-nexus
+
+DSD Nexus runs on Windows, Linux and macOS and can:
+
+* rip SACDs over the network from a PS3 that runs SACD Ripper in daemon mode, or
+  from a PS3 BluRay drive connected to the computer (Windows and Linux only)
+* convert SACD ISO, DSF and DSDIFF files, including DST compressed audio, from
+  the command line (dsdctl) or a desktop application (Nexus Forge)
+* mount SACD ISO files as folders of DSF files (sacd-vfs)
+
+DSD Nexus replaces SACD Extract. It does not include an application that runs on
+the PS3 itself, so the instructions below remain available for that purpose.
+
+Please report new issues with DSD Nexus at
+https://github.com/wichers/dsd-nexus/issues
 
    DISCLAIMER.  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND
    CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING,
